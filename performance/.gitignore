@@ -1,0 +1,4 @@
+results/*.json
+results/*.jsonl
+results/*.csv
+results/*.log

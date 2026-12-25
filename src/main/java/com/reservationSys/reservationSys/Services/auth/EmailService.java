@@ -56,8 +56,7 @@ public class EmailService {
             restTemplate.postForEntity(baseUrl + "/smtp/email", request, String.class);
         } catch (RestClientException e) {
             throw new MailSendException(
-                "Brevo email failed for recipient: " + to,
-                e
+                "Brevo email failed for recipient: " + e
             );
         }
     }
